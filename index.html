@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b0b14">
+<meta name="description" content="Throwback — an English recount-text game for Indonesian high-school students (SMA): rebuild your glitched camera roll, tag orientation, events and reorientation, play Past Tense Beat, and post your memories.">
+<title>Throwback · Recount Text</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>%F0%9F%93%B8</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&family=Caveat:wght@500;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=1">
+</head>
+<body>
+<div id="phone">
+  <div id="sbar"><span id="sb-time">9:41</span><span class="sb-notch"></span><span class="sb-ic">▂▄▆ <b>5G</b> <i class="batt"><i></i></i></span></div>
+  <section id="screen-lock" class="screen active"></section>
+  <section id="screen-feed" class="screen"></section>
+  <section id="screen-play" class="screen">
+    <header id="hud">
+      <div id="hud-bars"></div>
+      <div class="hud-row">
+        <button id="hud-exit" class="hbtn" title="Back to your feed">✕</button>
+        <div id="hud-mem"></div>
+        <span id="hud-timer" class="hidden" title="Story time left"></span>
+        <span id="hud-likes" title="Your score so far">♥ 0%</span>
+        <button id="hud-book" class="hbtn" title="Handbook">📖</button>
+        <button id="hud-tr" class="hbtn tr-btn" title="Show Indonesian translations">ID</button>
+        <button id="hud-sound" class="hbtn" title="Sound">🔊</button>
+      </div>
+    </header>
+    <main id="stage"></main>
+  </section>
+  <section id="screen-arcade" class="screen"></section>
+  <div id="modal" class="hidden"><div class="modal-card"></div></div>
+  <div id="vw-pop" class="hidden"></div>
+  <div id="toasts"></div>
+</div>
+
+<script src="js/core.js?v=1"></script>
+<script src="js/data.js?v=1"></script>
+<script src="js/memories/mpls.js?v=1"></script>
+<script src="js/memories/studytour.js?v=1"></script>
+<script src="js/memories/camping.js?v=1"></script>
+<script src="js/memories/agustus.js?v=1"></script>
+<script src="js/memories/futsal.js?v=1"></script>
+<script src="js/memories/bazaar.js?v=1"></script>
+<script src="js/memories/krakatoa.js?v=1"></script>
+<script src="js/memories/sumpah.js?v=1"></script>
+<script src="js/memories/cat.js?v=1"></script>
+<script src="js/ui.js?v=1"></script>
+<script src="js/beat.js?v=1"></script>
+<script src="js/stage-roll.js?v=1"></script>
+<script src="js/stage-tag.js?v=1"></script>
+<script src="js/stage-voice.js?v=1"></script>
+<script src="js/stage-glitch.js?v=1"></script>
+<script src="js/stage-post.js?v=1"></script>
+<script src="js/report.js?v=1"></script>
+<script src="js/main.js?v=1"></script>
+</body>
+</html>
